@@ -1,0 +1,11 @@
+node_modules/
+.aistudio/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+public/assets/aistudio/Paste_*
+public/assets/white-dart-company-stamp-source.png
