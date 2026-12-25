@@ -245,12 +245,7 @@ export const WHITE_DART_TELECALLER_TEMPLATE_HTML = `
 <p>Variable incentive compensation does not constitute guaranteed salary or assured annual remuneration.</p>
 {{/if}}
 
-<h3>Performance Targets and Incentive Eligibility</h3>
-<p>As this position involves target-oriented business activities, your performance shall be evaluated periodically against predefined and measurable performance indicators.</p>
-<p>Specific performance targets, incentive calculation methods, eligibility requirements and payment schedules shall be communicated to you in writing through the applicable incentive policy.</p>
-<p>Performance-linked incentives shall be calculated based on verified achievements during the relevant assessment period. Employees who consistently achieve or exceed their performance objectives may be eligible for additional incentive earnings and career advancement opportunities, subject to the applicable approved policy.</p>
-<p>Where performance falls below communicated expectations, the Company may provide feedback, coaching, additional training or an appropriate performance improvement plan. Continued unsatisfactory performance may result in appropriate employment action in accordance with applicable law and agreed employment terms.</p>
-<p>Failure to achieve a collection threshold in a particular month will not reduce the fixed gross monthly salary of ₹15,000 for work performed in that month. Collection-based salary levels are conditional monthly revisions and are not guaranteed in months when the corresponding target is not achieved.</p>
+<p>Collections will be verified monthly. Failure to achieve a collection tier will not reduce the fixed gross monthly salary of ₹15,000 payable for work performed. Performance may be reviewed periodically, and any future change to these agreed targets or compensation will be communicated and agreed in writing.</p>
 
 <h2>4. Roles and Responsibilities</h2>
 <p>As a {{employment.designation}} at White Dart Solutions, you shall be responsible for customer communication, lead generation, business development support and assigned telecalling activities.</p>

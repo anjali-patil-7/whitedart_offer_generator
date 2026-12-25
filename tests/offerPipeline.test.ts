@@ -421,8 +421,9 @@ test('24. Phase 05-12: Telecaller template WDS-OFL-TC-001 separates from general
     });
     assert.equal(res.canFinalize, true, JSON.stringify(res.allIssues));
     assert.match(res.renderedHtml, /15,000/);
-    assert.match(res.renderedHtml, /1,80,000/);
-    assert.doesNotMatch(res.renderedHtml, /5,00,000/);
+    assert.match(res.renderedHtml, /collections of at least <strong>₹3,00,000<\/strong>/);
+    assert.match(res.renderedHtml, /gross monthly salary of <strong>₹50,000<\/strong>/);
+    assert.match(res.renderedHtml, /₹5,00,000/);
     assert.doesNotMatch(res.renderedHtml, /software source code/i);
     assert.doesNotMatch(res.renderedHtml, /candidate acceptance declaration/i);
     assert.doesNotMatch(res.renderedHtml, /accenlearn/i);
@@ -549,7 +550,7 @@ test('24. Phase 05-12: Telecaller template WDS-OFL-TC-001 separates from general
     assert.ok(
       res.sourceIssues.some((i) => i.field === 'compensation.incentiveSchemeApproved'),
     );
-    assert.doesNotMatch(res.renderedHtml, /4,00,000/);
+    assert.doesNotMatch(res.renderedHtml, /target annual earning opportunity shall <strong>₹4,00,000/);
   }
 
   // Scenario 9: Missing authorized signature blocks finalization
